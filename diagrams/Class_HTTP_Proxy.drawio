@@ -1,0 +1,394 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="classes-http-proxy" name="Диаграмма классов">
+    <mxGraphModel dx="1440" dy="1060" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1440" pageHeight="1060" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="page-frame" value="" style="shape=rectangle;strokeColor=#000000;fillColor=none;rounded=0;strokeWidth=1;pointerEvents=0;connectable=0;movable=0;" vertex="1" parent="1">
+          <mxGeometry x="18" y="18" width="1404" height="1024" as="geometry" />
+        </mxCell>
+        <mxCell id="page-title" value="Диаграмма классов прокси-сервера HTTP" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=1;" vertex="1" parent="1">
+          <mxGeometry x="32" y="36" width="1376" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="bootstrap-note" value="" style="shape=note;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1;size=14;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="62" y="111" width="385" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="bootstrap-one" value="main() создаёт UrlFilter, Cache и Logger" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="bootstrap-note">
+          <mxGeometry x="12" y="14" width="355" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="bootstrap-two" value="и передаёт ссылки на них в ProxyServer." style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="bootstrap-note">
+          <mxGeometry x="12" y="33" width="355" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="server" value="" style="shape=rectangle;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1;rounded=0;html=0;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="540" y="78" width="360" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="server-name" value="ProxyServer" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="server">
+          <mxGeometry x="6" y="0" width="348" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="server-rule-0" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;connectable=0;movable=0;" vertex="1" parent="server">
+          <mxGeometry x="0" y="30" width="360" height="0" as="geometry" />
+        </mxCell>
+        <mxCell id="server-row-0-0" value="- filter_: const UrlFilter&amp;" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="server">
+          <mxGeometry x="10" y="35" width="340" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="server-row-0-1" value="- cache_: Cache&amp;" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="server">
+          <mxGeometry x="10" y="53" width="340" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="server-row-0-2" value="- logger_: Logger&amp;" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="server">
+          <mxGeometry x="10" y="71" width="340" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="server-rule-1" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;connectable=0;movable=0;" vertex="1" parent="server">
+          <mxGeometry x="0" y="94" width="360" height="0" as="geometry" />
+        </mxCell>
+        <mxCell id="server-row-1-0" value="- serve_clients(): void" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="server">
+          <mxGeometry x="10" y="99" width="340" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="server-row-1-1" value="- accept_client(): SOCKET" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="server">
+          <mxGeometry x="10" y="117" width="340" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="stats" value="" style="shape=rectangle;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1;rounded=0;html=0;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="1086" y="91" width="293" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="stats-stereotype" value="«struct»" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=12;fontStyle=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="stats">
+          <mxGeometry x="6" y="2" width="281" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="stats-name" value="RequestStats" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="stats">
+          <mxGeometry x="6" y="17" width="281" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="stats-rule-0" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;connectable=0;movable=0;" vertex="1" parent="stats">
+          <mxGeometry x="0" y="43" width="293" height="0" as="geometry" />
+        </mxCell>
+        <mxCell id="stats-row-0-0" value="+ hits: std::uint64_t" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="stats">
+          <mxGeometry x="10" y="48" width="273" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="stats-row-0-1" value="+ misses: std::uint64_t" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="stats">
+          <mxGeometry x="10" y="66" width="273" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="stats-row-0-2" value="+ blocked: std::uint64_t" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="stats">
+          <mxGeometry x="10" y="84" width="273" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="stats-row-0-3" value="+ errors: std::uint64_t" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="stats">
+          <mxGeometry x="10" y="102" width="273" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="filter" value="" style="shape=rectangle;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1;rounded=0;html=0;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="62" y="332" width="327" height="158" as="geometry" />
+        </mxCell>
+        <mxCell id="filter-name" value="UrlFilter" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="filter">
+          <mxGeometry x="6" y="0" width="315" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="filter-rule-0" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;connectable=0;movable=0;" vertex="1" parent="filter">
+          <mxGeometry x="0" y="30" width="327" height="0" as="geometry" />
+        </mxCell>
+        <mxCell id="filter-row-0-0" value="- path_: std::filesystem::path" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="filter">
+          <mxGeometry x="10" y="35" width="307" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="filter-row-0-1" value="- domains_: Domains" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="filter">
+          <mxGeometry x="10" y="53" width="307" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="filter-rule-1" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;connectable=0;movable=0;" vertex="1" parent="filter">
+          <mxGeometry x="0" y="76" width="327" height="0" as="geometry" />
+        </mxCell>
+        <mxCell id="filter-row-1-0" value="+ is_blocked(host: std::string_view) const: bool" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="filter">
+          <mxGeometry x="10" y="81" width="307" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="filter-row-1-1" value="+ add(domain: std::string_view): bool" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="filter">
+          <mxGeometry x="10" y="99" width="307" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="filter-row-1-2" value="+ remove(domain: std::string_view): bool" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="filter">
+          <mxGeometry x="10" y="117" width="307" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="filter-row-1-3" value="+ list() const: std::vector&lt;std::string&gt;" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="filter">
+          <mxGeometry x="10" y="135" width="307" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cache" value="" style="shape=rectangle;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1;rounded=0;html=0;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="519" y="332" width="402" height="212" as="geometry" />
+        </mxCell>
+        <mxCell id="cache-name" value="Cache" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="cache">
+          <mxGeometry x="6" y="0" width="390" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cache-rule-0" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;connectable=0;movable=0;" vertex="1" parent="cache">
+          <mxGeometry x="0" y="30" width="402" height="0" as="geometry" />
+        </mxCell>
+        <mxCell id="cache-row-0-0" value="- ttl_: std::chrono::seconds" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="cache">
+          <mxGeometry x="10" y="35" width="382" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cache-row-0-1" value="- capacity_: std::uint64_t" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="cache">
+          <mxGeometry x="10" y="53" width="382" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cache-row-0-2" value="- size_: std::uint64_t" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="cache">
+          <mxGeometry x="10" y="71" width="382" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cache-rule-1" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;connectable=0;movable=0;" vertex="1" parent="cache">
+          <mxGeometry x="0" y="94" width="402" height="0" as="geometry" />
+        </mxCell>
+        <mxCell id="cache-row-1-0" value="+ can_use(request: const HttpRequest&amp;): bool" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=4;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="cache">
+          <mxGeometry x="10" y="99" width="382" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cache-row-1-1" value="+ lookup(url: const std::string&amp;): Lookup" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="cache">
+          <mxGeometry x="10" y="117" width="382" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cache-row-1-2" value="+ put(pending_url:" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="cache">
+          <mxGeometry x="10" y="135" width="382" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cache-row-1-3" value="const std::shared_ptr&lt;const std::string&gt;&amp;," style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="cache">
+          <mxGeometry x="24" y="153" width="368" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cache-row-1-4" value="response: const HttpUpstreamResponse&amp;): void" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="cache">
+          <mxGeometry x="24" y="171" width="368" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cache-row-1-5" value="+ clear(): void" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="cache">
+          <mxGeometry x="10" y="189" width="382" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="logger" value="" style="shape=rectangle;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1;rounded=0;html=0;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="1051" y="332" width="328" height="158" as="geometry" />
+        </mxCell>
+        <mxCell id="logger-name" value="Logger" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="logger">
+          <mxGeometry x="6" y="0" width="316" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="logger-rule-0" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;connectable=0;movable=0;" vertex="1" parent="logger">
+          <mxGeometry x="0" y="30" width="328" height="0" as="geometry" />
+        </mxCell>
+        <mxCell id="logger-row-0-0" value="- file_: std::ofstream" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="logger">
+          <mxGeometry x="10" y="35" width="308" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="logger-row-0-1" value="- stats_: RequestStats" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="logger">
+          <mxGeometry x="10" y="53" width="308" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="logger-rule-1" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;connectable=0;movable=0;" vertex="1" parent="logger">
+          <mxGeometry x="0" y="76" width="328" height="0" as="geometry" />
+        </mxCell>
+        <mxCell id="logger-row-1-0" value="+ record(record: const RequestRecord&amp;): void" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="logger">
+          <mxGeometry x="10" y="81" width="308" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="logger-row-1-1" value="+ stats() const: RequestStats" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="logger">
+          <mxGeometry x="10" y="99" width="308" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="logger-row-1-2" value="+ start_watch(): void" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="logger">
+          <mxGeometry x="10" y="117" width="308" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="logger-row-1-3" value="+ stop_watch(): void" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="logger">
+          <mxGeometry x="10" y="135" width="308" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="parser" value="" style="shape=rectangle;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1;rounded=0;html=0;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="62" y="650" width="356" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="parser-name" value="HttpParser" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="parser">
+          <mxGeometry x="6" y="0" width="344" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="parser-rule-0" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;connectable=0;movable=0;" vertex="1" parent="parser">
+          <mxGeometry x="0" y="30" width="356" height="0" as="geometry" />
+        </mxCell>
+        <mxCell id="parser-row-0-0" value="+ parse_headers(headers: std::string_view):" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=4;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="parser">
+          <mxGeometry x="10" y="35" width="336" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="parser-row-0-1" value="HttpRequest" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=4;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="parser">
+          <mxGeometry x="24" y="53" width="322" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="parser-row-0-2" value="+ parse_response_headers(" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=4;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="parser">
+          <mxGeometry x="10" y="71" width="336" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="parser-row-0-3" value="headers: std::string_view): HttpResponseHead" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=4;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="parser">
+          <mxGeometry x="24" y="89" width="322" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="session" value="" style="shape=rectangle;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1;rounded=0;html=0;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="519" y="650" width="402" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="session-name" value="ClientSession" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="session">
+          <mxGeometry x="6" y="0" width="390" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="session-rule-0" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;connectable=0;movable=0;" vertex="1" parent="session">
+          <mxGeometry x="0" y="30" width="402" height="0" as="geometry" />
+        </mxCell>
+        <mxCell id="session-row-0-0" value="- socket_: SOCKET" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="session">
+          <mxGeometry x="10" y="35" width="382" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="session-rule-1" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;connectable=0;movable=0;" vertex="1" parent="session">
+          <mxGeometry x="0" y="58" width="402" height="0" as="geometry" />
+        </mxCell>
+        <mxCell id="session-row-1-0" value="+ ClientSession(socket: SOCKET)" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="session">
+          <mxGeometry x="10" y="63" width="382" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="session-row-1-1" value="+ handle(stopping: const std::atomic_bool&amp;," style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="session">
+          <mxGeometry x="10" y="81" width="382" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="session-row-1-2" value="filter: const UrlFilter&amp;, cache: Cache&amp;," style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="session">
+          <mxGeometry x="24" y="99" width="368" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="session-row-1-3" value="logger: Logger&amp;, timeout_seconds: int): void" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="session">
+          <mxGeometry x="24" y="117" width="368" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="upstream" value="" style="shape=rectangle;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1;rounded=0;html=0;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="1022" y="650" width="357" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="upstream-name" value="HttpUpstream" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="upstream">
+          <mxGeometry x="6" y="0" width="345" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="upstream-rule-0" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;connectable=0;movable=0;" vertex="1" parent="upstream">
+          <mxGeometry x="0" y="30" width="357" height="0" as="geometry" />
+        </mxCell>
+        <mxCell id="upstream-row-0-0" value="+ forward(request: const HttpRequest&amp;," style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=4;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="upstream">
+          <mxGeometry x="10" y="35" width="337" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="upstream-row-0-1" value="timeout_seconds: int," style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=4;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="upstream">
+          <mxGeometry x="24" y="53" width="323" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="upstream-row-0-2" value="stopping: const std::atomic_bool&amp;):" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=4;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="upstream">
+          <mxGeometry x="24" y="71" width="323" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="upstream-row-0-3" value="HttpUpstreamResponse" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=4;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="upstream">
+          <mxGeometry x="24" y="89" width="323" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="data-title" value="Структуры данных в сигнатурах методов" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=15;fontStyle=1;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=1;" vertex="1" parent="1">
+          <mxGeometry x="62" y="844" width="1317" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="request" value="" style="shape=rectangle;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1;rounded=0;html=0;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="62" y="882" width="356" height="143" as="geometry" />
+        </mxCell>
+        <mxCell id="request-stereotype" value="«struct»" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=12;fontStyle=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="request">
+          <mxGeometry x="6" y="2" width="344" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="request-name" value="HttpRequest" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="request">
+          <mxGeometry x="6" y="17" width="344" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="request-rule-0" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;connectable=0;movable=0;" vertex="1" parent="request">
+          <mxGeometry x="0" y="43" width="356" height="0" as="geometry" />
+        </mxCell>
+        <mxCell id="request-row-0-0" value="+ method: std::string" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="request">
+          <mxGeometry x="10" y="48" width="336" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="request-row-0-1" value="+ url: std::string" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="request">
+          <mxGeometry x="10" y="66" width="336" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="request-row-0-2" value="+ host: std::string" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="request">
+          <mxGeometry x="10" y="84" width="336" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="request-row-0-3" value="+ headers: std::vector&lt;HttpHeader&gt;" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="request">
+          <mxGeometry x="10" y="102" width="336" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="request-row-0-4" value="+ body: std::string" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="request">
+          <mxGeometry x="10" y="120" width="336" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="record" value="" style="shape=rectangle;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1;rounded=0;html=0;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="519" y="882" width="402" height="143" as="geometry" />
+        </mxCell>
+        <mxCell id="record-stereotype" value="«struct»" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=12;fontStyle=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="record">
+          <mxGeometry x="6" y="2" width="390" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="record-name" value="RequestRecord" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="record">
+          <mxGeometry x="6" y="17" width="390" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="record-rule-0" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;connectable=0;movable=0;" vertex="1" parent="record">
+          <mxGeometry x="0" y="43" width="402" height="0" as="geometry" />
+        </mxCell>
+        <mxCell id="record-row-0-0" value="+ client_ip: std::string" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="record">
+          <mxGeometry x="10" y="48" width="382" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="record-row-0-1" value="+ method: std::string" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="record">
+          <mxGeometry x="10" y="66" width="382" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="record-row-0-2" value="+ url: std::string" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="record">
+          <mxGeometry x="10" y="84" width="382" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="record-row-0-3" value="+ result: RequestResult" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="record">
+          <mxGeometry x="10" y="102" width="382" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="record-row-0-4" value="+ status: unsigned int" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="record">
+          <mxGeometry x="10" y="120" width="382" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="response" value="" style="shape=rectangle;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1;rounded=0;html=0;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="1022" y="882" width="357" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="response-stereotype" value="«struct»" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=12;fontStyle=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="response">
+          <mxGeometry x="6" y="2" width="345" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="response-name" value="HttpUpstreamResponse" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="response">
+          <mxGeometry x="6" y="17" width="345" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="response-rule-0" value="" style="shape=line;strokeColor=#000000;strokeWidth=1;connectable=0;movable=0;" vertex="1" parent="response">
+          <mxGeometry x="0" y="43" width="357" height="0" as="geometry" />
+        </mxCell>
+        <mxCell id="response-row-0-0" value="+ status_code: unsigned int" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="response">
+          <mxGeometry x="10" y="48" width="337" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="response-row-0-1" value="+ headers: std::vector&lt;HttpHeader&gt;" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="response">
+          <mxGeometry x="10" y="66" width="337" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="response-row-0-2" value="+ message: std::shared_ptr&lt;const std::string&gt;" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="response">
+          <mxGeometry x="10" y="84" width="337" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="response-row-0-3" value="+ transfer_time: std::chrono::seconds" style="shape=label;fillColor=none;strokeColor=none;html=0;fontFamily=Arial;fontColor=#000000;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;overflow=visible;connectable=0;movable=0;" vertex="1" parent="response">
+          <mxGeometry x="10" y="102" width="337" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="server-filter" value="" source="server" target="filter" edge="1" parent="1" style="noEdgeStyle=1;rounded=0;html=0;strokeColor=#000000;strokeWidth=1;dashed=0;dashPattern=4 4;startArrow=none;startFill=0;startSize=12;endArrow=open;endFill=0;endSize=9;exitX=0.094444444;exitY=1.0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.498470948;entryY=0.0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Arial;fontColor=#000000;fontSize=13;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="574" y="267" />
+              <mxPoint x="225" y="267" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="server-cache" value="" source="server" target="cache" edge="1" parent="1" style="noEdgeStyle=1;rounded=0;html=0;strokeColor=#000000;strokeWidth=1;dashed=0;dashPattern=4 4;startArrow=none;startFill=0;startSize=12;endArrow=open;endFill=0;endSize=9;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Arial;fontColor=#000000;fontSize=13;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="server-logger" value="" source="server" target="logger" edge="1" parent="1" style="noEdgeStyle=1;rounded=0;html=0;strokeColor=#000000;strokeWidth=1;dashed=0;dashPattern=4 4;startArrow=none;startFill=0;startSize=12;endArrow=open;endFill=0;endSize=9;exitX=0.905555556;exitY=1.0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.442073171;entryY=0.0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Arial;fontColor=#000000;fontSize=13;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="866" y="267" />
+              <mxPoint x="1196" y="267" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="server-session" value="«create»" source="server" target="session" edge="1" parent="1" style="noEdgeStyle=1;rounded=0;html=0;strokeColor=#000000;strokeWidth=1;dashed=1;dashPattern=4 4;startArrow=none;startFill=0;startSize=12;endArrow=open;endFill=0;endSize=9;exitX=0.302777778;exitY=1.0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.323383085;entryY=0.0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Arial;fontColor=#000000;fontSize=13;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.41999999999999993" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="649" y="292" />
+              <mxPoint x="441" y="292" />
+              <mxPoint x="441" y="563" />
+              <mxPoint x="649" y="563" />
+            </Array>
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="session-filter" value="" source="session" target="filter" edge="1" parent="1" style="noEdgeStyle=1;rounded=0;html=0;strokeColor=#000000;strokeWidth=1;dashed=1;dashPattern=4 4;startArrow=none;startFill=0;startSize=12;endArrow=open;endFill=0;endSize=9;exitX=0.144278607;exitY=0.0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.498470948;entryY=1.0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Arial;fontColor=#000000;fontSize=13;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="577" y="596" />
+              <mxPoint x="225" y="596" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="session-cache" value="" source="session" target="cache" edge="1" parent="1" style="noEdgeStyle=1;rounded=0;html=0;strokeColor=#000000;strokeWidth=1;dashed=1;dashPattern=4 4;startArrow=none;startFill=0;startSize=12;endArrow=open;endFill=0;endSize=9;exitX=0.5;exitY=0.0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1.0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Arial;fontColor=#000000;fontSize=13;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="session-logger" value="" source="session" target="logger" edge="1" parent="1" style="noEdgeStyle=1;rounded=0;html=0;strokeColor=#000000;strokeWidth=1;dashed=1;dashPattern=4 4;startArrow=none;startFill=0;startSize=12;endArrow=open;endFill=0;endSize=9;exitX=0.848258706;exitY=0.0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.442073171;entryY=1.0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Arial;fontColor=#000000;fontSize=13;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="860" y="596" />
+              <mxPoint x="1196" y="596" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="session-parser" value="" source="session" target="parser" edge="1" parent="1" style="noEdgeStyle=1;rounded=0;html=0;strokeColor=#000000;strokeWidth=1;dashed=1;dashPattern=4 4;startArrow=none;startFill=0;startSize=12;endArrow=open;endFill=0;endSize=9;exitX=0.0;exitY=0.421428571;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.0;entryY=0.526785714;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Arial;fontColor=#000000;fontSize=13;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="session-upstream" value="" source="session" target="upstream" edge="1" parent="1" style="noEdgeStyle=1;rounded=0;html=0;strokeColor=#000000;strokeWidth=1;dashed=1;dashPattern=4 4;startArrow=none;startFill=0;startSize=12;endArrow=open;endFill=0;endSize=9;exitX=1.0;exitY=0.421428571;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.0;entryY=0.526785714;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Arial;fontColor=#000000;fontSize=13;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="upstream-parser" value="" source="upstream" target="parser" edge="1" parent="1" style="noEdgeStyle=1;rounded=0;html=0;strokeColor=#000000;strokeWidth=1;dashed=1;dashPattern=4 4;startArrow=none;startFill=0;startSize=12;endArrow=open;endFill=0;endSize=9;exitX=0.49859944;exitY=1.0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.502808989;entryY=1.0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Arial;fontColor=#000000;fontSize=13;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="1200" y="815" />
+              <mxPoint x="241" y="815" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="logger-stats" value="1" source="logger" target="stats" edge="1" parent="1" style="noEdgeStyle=1;rounded=0;html=0;strokeColor=#000000;strokeWidth=1;dashed=0;dashPattern=4 4;startArrow=diamond;startFill=1;startSize=12;endArrow=none;endFill=0;endSize=9;exitX=0.881097561;exitY=0.0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.866894198;entryY=1.0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Arial;fontColor=#000000;fontSize=13;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.6799999999999999" y="0" as="geometry">
+            <mxPoint x="14" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

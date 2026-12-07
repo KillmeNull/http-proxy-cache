@@ -39,19 +39,19 @@
         <mxCell id="m1" value="1: TCP-подключение к :8080" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" edge="1" parent="1">
           <mxGeometry relative="1" as="geometry"><mxPoint x="80" y="140" as="sourcePoint" /><mxPoint x="230" y="140" as="targetPoint" /></mxGeometry>
         </mxCell>
-        <mxCell id="m2" value="2: handle(socket)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+        <mxCell id="m2" value="2: ClientSession(socket)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" edge="1" parent="1">
           <mxGeometry relative="1" as="geometry"><mxPoint x="230" y="175" as="sourcePoint" /><mxPoint x="380" y="175" as="targetPoint" /></mxGeometry>
         </mxCell>
         <mxCell id="m3" value="3: GET http://example.com/ HTTP/1.1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" edge="1" parent="1">
           <mxGeometry relative="1" as="geometry"><mxPoint x="80" y="215" as="sourcePoint" /><mxPoint x="380" y="215" as="targetPoint" /></mxGeometry>
         </mxCell>
-        <mxCell id="m4" value="4: parseRequest(socket)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+        <mxCell id="m4" value="4: parse_headers(headers)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" edge="1" parent="1">
           <mxGeometry relative="1" as="geometry"><mxPoint x="380" y="250" as="sourcePoint" /><mxPoint x="530" y="250" as="targetPoint" /></mxGeometry>
         </mxCell>
         <mxCell id="m5" value="5: HttpRequest" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;labelBackgroundColor=#ffffff;" edge="1" parent="1">
           <mxGeometry relative="1" as="geometry"><mxPoint x="530" y="280" as="sourcePoint" /><mxPoint x="380" y="280" as="targetPoint" /></mxGeometry>
         </mxCell>
-        <mxCell id="m6" value="6: isBlocked(&quot;example.com&quot;)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+        <mxCell id="m6" value="6: is_blocked(&quot;example.com&quot;)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" edge="1" parent="1">
           <mxGeometry relative="1" as="geometry"><mxPoint x="380" y="315" as="sourcePoint" /><mxPoint x="680" y="315" as="targetPoint" /></mxGeometry>
         </mxCell>
         <mxCell id="m7" value="7: результат проверки" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;labelBackgroundColor=#ffffff;" edge="1" parent="1">
@@ -74,7 +74,7 @@
         <mxCell id="g2" value="[домен разрешён]" style="text;html=1;align=left;verticalAlign=middle;fontStyle=2;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
           <mxGeometry x="40" y="432" width="250" height="25" as="geometry" />
         </mxCell>
-        <mxCell id="m9" value="9: get(&quot;http://example.com/&quot;)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+        <mxCell id="m9" value="9: lookup(&quot;http://example.com/&quot;)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" edge="1" parent="1">
           <mxGeometry relative="1" as="geometry"><mxPoint x="380" y="470" as="sourcePoint" /><mxPoint x="830" y="470" as="targetPoint" /></mxGeometry>
         </mxCell>
         <mxCell id="m10" value="10: ответ или «нет записи»" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;labelBackgroundColor=#ffffff;" edge="1" parent="1">
@@ -111,7 +111,7 @@
         <mxCell id="g5" value="[ответ подходит под правила кеширования]" style="text;html=1;align=left;verticalAlign=middle;fontStyle=2;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
           <mxGeometry x="400" y="670" width="300" height="25" as="geometry" />
         </mxCell>
-        <mxCell id="m14" value="14: put(url, response)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+        <mxCell id="m14" value="14: put(pending_url, response)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" edge="1" parent="1">
           <mxGeometry relative="1" as="geometry"><mxPoint x="380" y="720" as="sourcePoint" /><mxPoint x="830" y="720" as="targetPoint" /></mxGeometry>
         </mxCell>
 
@@ -120,7 +120,7 @@
         </mxCell>
 
         
-        <mxCell id="m16" value="16: log(URL, результат, код, время)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+        <mxCell id="m16" value="16: record(entry)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" edge="1" parent="1">
           <mxGeometry relative="1" as="geometry"><mxPoint x="380" y="840" as="sourcePoint" /><mxPoint x="1130" y="840" as="targetPoint" /></mxGeometry>
         </mxCell>
         <mxCell id="m17" value="17: закрыть соединение" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endFill=0;labelBackgroundColor=#ffffff;" edge="1" parent="1">
