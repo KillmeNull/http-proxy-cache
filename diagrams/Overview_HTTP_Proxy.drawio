@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="overview-http-proxy" name="Схема работы HTTP-прокси">
+    <mxGraphModel dx="1060" dy="348" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1060" pageHeight="348" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="frame" value="" style="shape=rectangle;strokeColor=#000000;fillColor=none;strokeWidth=1;rounded=0;pointerEvents=0;connectable=0;movable=0;" vertex="1" parent="1">
+          <mxGeometry x="16" y="16" width="1028" height="316" as="geometry" />
+        </mxCell>
+        <mxCell id="page-title" value="Схема работы HTTP-прокси" style="shape=label;fillColor=none;strokeColor=none;fontFamily=Arial;fontColor=#000000;fontSize=23;fontStyle=1;align=center;verticalAlign=middle;spacing=0;html=0;connectable=0;movable=1;" vertex="1" parent="1">
+          <mxGeometry x="28" y="28" width="1004" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="curl" value="" style="shape=rectangle;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1;rounded=0;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="58" y="100" width="184" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="curl-title" value="Клиент" style="shape=label;fillColor=none;strokeColor=none;fontFamily=Arial;fontColor=#000000;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=0;html=0;connectable=0;movable=0;" vertex="1" parent="curl">
+          <mxGeometry x="12" y="17" width="160" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="curl-address" value="curl" style="shape=label;fillColor=none;strokeColor=none;fontFamily=Arial;fontColor=#000000;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;spacing=0;html=0;connectable=0;movable=0;" vertex="1" parent="curl">
+          <mxGeometry x="12" y="46" width="160" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="proxy" value="" style="shape=rectangle;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1;rounded=0;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="414" y="100" width="232" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="proxy-title" value="Наш HTTP-прокси" style="shape=label;fillColor=none;strokeColor=none;fontFamily=Arial;fontColor=#000000;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=0;html=0;connectable=0;movable=0;" vertex="1" parent="proxy">
+          <mxGeometry x="12" y="17" width="208" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="proxy-address" value="127.0.0.1:8081" style="shape=label;fillColor=none;strokeColor=none;fontFamily=Arial;fontColor=#000000;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;spacing=0;html=0;connectable=0;movable=0;" vertex="1" parent="proxy">
+          <mxGeometry x="12" y="46" width="208" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="origin" value="" style="shape=rectangle;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1;rounded=0;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="818" y="100" width="184" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="origin-title" value="Веб-сервер" style="shape=label;fillColor=none;strokeColor=none;fontFamily=Arial;fontColor=#000000;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=0;html=0;connectable=0;movable=0;" vertex="1" parent="origin">
+          <mxGeometry x="12" y="17" width="160" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="origin-address" value="127.0.0.1:8000" style="shape=label;fillColor=none;strokeColor=none;fontFamily=Arial;fontColor=#000000;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;spacing=0;html=0;connectable=0;movable=0;" vertex="1" parent="origin">
+          <mxGeometry x="12" y="46" width="160" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="log" value="" style="shape=rectangle;strokeColor=#000000;fillColor=#ffffff;strokeWidth=1;rounded=0;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="434" y="264" width="192" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="log-title" value="Журнал" style="shape=label;fillColor=none;strokeColor=none;fontFamily=Arial;fontColor=#000000;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=0;html=0;connectable=0;movable=0;" vertex="1" parent="log">
+          <mxGeometry x="12" y="8" width="168" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="log-address" value="proxy.log" style="shape=label;fillColor=none;strokeColor=none;fontFamily=Arial;fontColor=#000000;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;spacing=0;html=0;connectable=0;movable=0;" vertex="1" parent="log">
+          <mxGeometry x="12" y="29" width="168" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="wire-1" value="HTTP-запрос" source="curl" target="proxy" edge="1" parent="1" style="noEdgeStyle=1;rounded=0;html=0;strokeColor=#000000;strokeWidth=1;dashed=0;dashPattern=4 4;endArrow=block;endFill=1;endSize=9;exitX=1.0;exitY=0.336842105;exitPerimeter=0;entryX=0.0;entryY=0.336842105;entryPerimeter=0;fontFamily=Arial;fontSize=15;fontColor=#000000;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0" y="0" as="geometry">
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wire-2" value="Ответ клиенту" source="proxy" target="curl" edge="1" parent="1" style="noEdgeStyle=1;rounded=0;html=0;strokeColor=#000000;strokeWidth=1;dashed=1;dashPattern=4 4;endArrow=open;endFill=0;endSize=9;exitX=0.0;exitY=0.757894737;exitPerimeter=0;entryX=1.0;entryY=0.757894737;entryPerimeter=0;fontFamily=Arial;fontSize=15;fontColor=#000000;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0" y="0" as="geometry">
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wire-3" value="Запрос к сайту" source="proxy" target="origin" edge="1" parent="1" style="noEdgeStyle=1;rounded=0;html=0;strokeColor=#000000;strokeWidth=1;dashed=0;dashPattern=4 4;endArrow=block;endFill=1;endSize=9;exitX=1.0;exitY=0.336842105;exitPerimeter=0;entryX=0.0;entryY=0.336842105;entryPerimeter=0;fontFamily=Arial;fontSize=15;fontColor=#000000;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0" y="0" as="geometry">
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wire-4" value="Ответ сайта" source="origin" target="proxy" edge="1" parent="1" style="noEdgeStyle=1;rounded=0;html=0;strokeColor=#000000;strokeWidth=1;dashed=1;dashPattern=4 4;endArrow=open;endFill=0;endSize=9;exitX=0.0;exitY=0.757894737;exitPerimeter=0;entryX=1.0;entryY=0.757894737;entryPerimeter=0;fontFamily=Arial;fontSize=15;fontColor=#000000;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0" y="0" as="geometry">
+            <mxPoint x="0" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wire-5" value="Запись об обращении" source="proxy" target="log" edge="1" parent="1" style="noEdgeStyle=1;rounded=0;html=0;strokeColor=#000000;strokeWidth=1;dashed=1;dashPattern=4 4;endArrow=open;endFill=0;endSize=9;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;fontFamily=Arial;fontSize=15;fontColor=#000000;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0" y="0" as="geometry">
+            <mxPoint x="90" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
